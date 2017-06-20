@@ -62,4 +62,5 @@ Przykład {id_user: '0', login: 'moti', password: 'palka', first_name: 'Mikołaj
 * id_record
 * length
 * time
+
 Przykład {id_record: '0', length: '10', time: '10'}
