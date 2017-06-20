@@ -17,7 +17,7 @@
 * RETURN: body: {id: id_user, token: token}
 ### Data
 * Method: GET
-* URL: /user/data
+* URL: /user/data?id=$1
 * QUERRY: id
 * HEADERS: 'Authentication': token
 * RETURN: User{JSON}
@@ -25,7 +25,7 @@
 Przykład http://localhost:3001/user/data?id=0
 ### Friends
 * Method: GET
-* URL: /user/data
+* URL: /user/data?id=$
 * QUERRY: id
 * HEADERS: 'Authentication': token
 * RETURN: [User{JSON}]
@@ -34,7 +34,7 @@ Przykład http://localhost:3001/user/friends?id=0
 ## History
 ### Get history
 * Method: GET
-* URL: /history
+* URL: /history?id=$1
 * QUERRY: id
 * HEADERS: 'Authentication': token
 * RETURN: [Record{JSON}]
@@ -42,7 +42,7 @@ Przykład http://localhost:3001/user/friends?id=0
 Przykład http://localhost:3001/history?id=0
 ### Get last record
 * Method: GET
-* URL: /history/last
+* URL: /history/last?id=$
 * QUERRY: id
 * HEADERS: 'Authentication': token
 * RETURN: [Record{JSON}]
