@@ -10,11 +10,12 @@
 * URL: /user/login
 * BODY: login, password
 * RETURN: body: {id: id_user, token: token}
-### Register [Work in progress]
+### Register (Czeka na **develop**)
 * Method: POST
 * URL: /user/register
 * BODY: login, password, first_name, last_name, e_mail
-* RETURN: body: {id: id_user, token: token}
+* RETURN: body: {status: "OK"}
+* ALT. RETURN: body: {status: "ERROR", message: string} // gdy np. użytkownik już istnieje
 ### Data
 * Method: GET
 * URL: /user/data?id=$1
